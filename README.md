@@ -1,11 +1,7 @@
 <h1 align="center">Hi 👋, I'm Hiruna Rathnayaka</h1>
 <h3 align="center">A passionate Network and System Engineer from SriLanka.</h3>
 
-<p align="center">
-  <!-- Profile photo -->
-  <img src="netEng.jpg.webp" 
-       alt="Profile Photo" width="250" height="200" style="border-radius:50%;"/>
-</p>
+
 
 <p align="center">
   <!-- Profile views badge -->
@@ -13,11 +9,7 @@
        alt="mrhirunanavod" />
 </p>
 
-<p align="center">
-  <!-- Banner style image -->
-  <img src="networking-neon-style-blue-wide-banner-design-background-abstract-modern-3d-banner-design-with-dark-blue-technology-geometric-background-vector-illustration_181182-28017.jpg.avif" 
-       alt="Profile Banner" width="1200" height="55"/>
-</p>
+
 
 <p align="center">
   <!-- GitHub Trophy -->
