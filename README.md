@@ -3,32 +3,17 @@
 
 
 
-<p align="center">
-  <!-- Profile views badge -->
-  <img src="https://komarev.com/ghpvc/?username=mrhirunanavod&label=Profile%20views&color=0e75b6&style=flat" 
-       alt="mrhirunanavod" />
-</p>
-
-
-
-<p align="center">
-  <!-- GitHub Trophy -->
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="91657958-61b4fd00-eb00-11ea-9def-dc7ef5367e34.png" width="40"/>
-  </a>
-</p>
-
 
 
 - 🔭 I’m currently studying in **SLIIT**
 
 - 🌱 I’m currently learning **Cisco,C,python**
 
-- 🤝 I’m looking for help with **Medisure,Car detection**
+- 🤝 I’m looking for help with **New Project(Design implementation**
 
 - 👨‍💻 All of my projects are available at [github,IntelliJ](github,IntelliJ)
 
-- 💬 Ask me about **java,python,R,sql**
+- 💬 Ask me about **cisco,C,cloud,java,python,R,sql**
 
 - 📫 How to reach me **hirunarathnayaka055@gmail.com**
 
