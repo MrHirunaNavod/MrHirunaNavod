@@ -9,7 +9,7 @@
 
 - 🌱 I’m currently learning **Cisco,C,python**
 
-- 🤝 I’m looking for help with **New Project(Design implementation)**
+- 🤝 I’m looking for help with **New Project(Design Implementation)**
 
 - 👨‍💻 All of my projects are available at [github,IntelliJ](github,IntelliJ)
 
