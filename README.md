@@ -20,7 +20,12 @@
 <p align="left">
 <a href="https://www.facebook.com/share/1CxT6p6GW1/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="hiruna rathnayaka" height="30" width="40" /></a>
 <a href="https://www.instagram.com/hiruu_n_?igsh=d2l5NW5lZHhuOWEy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="hiruu.n" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/hiruna-rathnayaka-5829733b9?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="blank"><img align="center" src="https://share.google/m05l3BWZ77lKmPE57" alt="hiruna rathnayaka" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/hiruna-rathnayaka-5829733b9/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg"
+         alt="LinkedIn"
+         width="60"
+         height="60">
+</a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
